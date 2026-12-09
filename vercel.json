@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/blog/kids-party-ideas-liverpool-beyond-soft-play.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/kids-party-ideas-liverpool-beyond-soft-play",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/classic-version.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/classic-version",
+      "destination": "/",
+      "statusCode": 301
+    }
+  ]
+}

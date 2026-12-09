@@ -236,7 +236,7 @@ POSTS = [
   <li>What do the children take home? A party bag of sweets, or something they will keep?</li>
   <li>Where do parents wait, and how many adults need to stay?</li>
 </ul>
-<p>At our own <a href="/">recording studio parties</a> the answers are: flat package pricing from £199 for 8 children, slots of 1.5 or 2 hours including a party room for food, a private studio, a recorded song on a vinyl-style CD plus a download, and a parents' lounge with a bar. At least one parent or guardian stays throughout. If you are weighing up other kinds of venue, our guide to <a href="/blog/kids-party-ideas-liverpool-beyond-soft-play.html">party ideas beyond soft play</a> runs through the main categories.</p>
+<p>At our own <a href="/">recording studio kids parties in Liverpool</a> the answers are: flat package pricing from £199 for 8 children, slots of 1.5 or 2 hours including a party room for food, a private studio, a recorded song on a vinyl-style CD plus a download, and a parents' lounge with a bar. At least one parent or guardian stays throughout.</p>
 
 <h2>Getting There: City Centre Logistics</h2>
 <p>If you book anywhere in the city centre, give parents the practical details in advance so nobody arrives flustered.</p>
@@ -340,78 +340,6 @@ POSTS = [
 <div class="article-callout">
   <h3>A sample budget: recording studio party for 8</h3>
   <p>Gold Popstar Party £199, plus a supermarket cake, pizzas delivered to the studio, drinks and snacks brought from home. Most families doing it this way land somewhere in the mid £200s all in, with every child taking home a CD and download of their recording. Want exact numbers for your group size? <a href="/contact/#enquire">Ask us for a quote</a>.</p>
-</div>
-""",
-    },
-    {
-        "slug": "kids-party-ideas-liverpool-beyond-soft-play",
-        "tag": "Ideas",
-        "title": "Kids' Party Ideas in Liverpool Beyond Soft Play",
-        "meta_title": "Kids' Party Ideas in Liverpool Beyond Soft Play | CoverStar Kids Parties",
-        "description": "Bored of the same soft play and trampoline parties? Here are children's party ideas across Liverpool, from recording studios to museums, beaches and stadium tours, sorted by age.",
-        "image": "/assets/images/popstar-party-singing.jpg",
-        "image_alt": "Children singing together into a studio microphone at a Liverpool pop star party",
-        "excerpt": "Soft play has its place, but by age seven most children have been to the same three venues. Here are the Liverpool alternatives parents tell us they wish they had found sooner.",
-        "lead": "There is nothing wrong with soft play. For toddlers and infants it is close to perfect. The problem is that by Year 2 or 3 most children in Liverpool have been to every soft play centre and trampoline park within half an hour of home, often several times each. If you are hunting for something different, Liverpool has more options than its retail parks suggest.",
-        "body": """
-<h2>Creative and Performance Parties</h2>
-<h3>Record a song in a real studio</h3>
-<p>This is what we do, so we will declare the bias up front. A group of children rehearse and record a pop song with a professional sound engineer in a working Liverpool recording studio, with a lyric screen and backing track so nobody needs to be a confident singer. The birthday child can do solo takes, everyone sings the chorus together, and each child leaves with the recording on a vinyl-style CD and a download. It suits ages 7 to 16, works equally well for mixed groups, and the recording is something families genuinely keep. <a href="/">See how a CoverStar party works</a>.</p>
-<h3>Pottery painting and craft studios</h3>
-<p>Liverpool has several paint-your-own-pottery and craft studios that host parties. Quieter than an activity party, good for children who prefer making to running, and everyone takes home what they made. Allow for a return trip or postage if pieces need glazing and firing.</p>
-<h3>Theatre and drama workshops</h3>
-<p>Several Liverpool drama schools and theatres run party workshops where a practitioner leads games and a mini performance. A good fit for children who love dressing up and being the centre of attention.</p>
-
-<h2>Out and About in Liverpool</h2>
-<h3>Museums on the waterfront</h3>
-<p>The World Museum, Museum of Liverpool and the Maritime Museum are free to enter, which makes a self-organised museum trail party one of the cheapest options in the city. Set a scavenger hunt, finish with cake at a nearby café. Best for smaller, well-behaved groups with plenty of adults.</p>
-<h3>Beaches and parks</h3>
-<p>Crosby beach with the Antony Gormley iron men, Formby's dunes and pinewoods, and Sefton Park with its Palm House are all free and a short drive or Merseyrail trip from the city. Great for summer birthdays with a picnic and games. Have a wet-weather backup.</p>
-<h3>Stadium tours</h3>
-<p>For a football-mad child, a stadium tour at Anfield is a memorable birthday treat for a small group, especially combined with lunch afterwards. Check minimum ages and group terms with the club.</p>
-<h3>The Mersey Ferry and the Beatles</h3>
-<p>A ferry across the Mersey followed by the Beatles Story at the Albert Dock is a proper Liverpool day out for older children who are into music. If your child is a budding musician, pair the Beatles theme with recording a Beatles song at a studio party and you have a theme that runs through the whole day.</p>
-
-<h2>Active Alternatives to Soft Play</h2>
-<ul>
-  <li><strong>Climbing and bouldering centres</strong> run children's parties with instructors. Good for ages 6 and up with a competitive streak.</li>
-  <li><strong>Swimming parties</strong> at council leisure centres are often good value and include a party room. Check lifeguard ratios and adult requirements.</li>
-  <li><strong>Football and multi-sport parties</strong> on 3G pitches with a coach. Simple, cheap per head, and parents can watch from the sideline.</li>
-  <li><strong>Bowling and arcades</strong> remain a reliable crowd-pleaser from about age 8, and most alleys offer party packages with food.</li>
-  <li><strong>Escape rooms</strong> for ages 10 and up. Most rooms take 4 to 8 players, so book two rooms for a bigger group.</li>
-</ul>
-
-<h2>Food-Led Parties</h2>
-<p>Pizza-making and cupcake-decorating parties have become popular because they solve two problems at once: the activity and the food are the same thing. Several Liverpool restaurants and cookery schools offer them. They suit smaller groups and children who like a bit of mess.</p>
-
-<h2>Matching the Idea to the Age</h2>
-<div class="article-table-scroll">
-<table>
-  <thead>
-    <tr><th>Age</th><th>What usually works</th><th>What usually does not</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>4 to 6</td><td>Soft play, swimming, simple craft, entertainer at home</td><td>Anything needing concentration for more than 20 minutes</td></tr>
-    <tr><td>7 to 9</td><td>Recording studio, football, climbing, bowling, pottery</td><td>Bouncy castles and soft play (too babyish, they will tell you)</td></tr>
-    <tr><td>10 to 12</td><td>Recording studio, escape rooms, cinema plus food, museum trail</td><td>Big whole-class parties</td></tr>
-    <tr><td>13 to 16</td><td>Recording studio, escape rooms, food-led, photoshoot, trampoline teen nights</td><td>Anything that feels organised by parents</td></tr>
-  </tbody>
-</table>
-</div>
-
-<h2>Questions to Ask Any Venue</h2>
-<ul>
-  <li>Is the space private for the party or shared with the public?</li>
-  <li>How many adults need to stay, and where do they wait?</li>
-  <li>Can we bring our own food and cake?</li>
-  <li>What does each child take home?</li>
-  <li>What happens if a child does not want to join in?</li>
-</ul>
-<p>That last question matters more than parents expect. At our studio the answer is that nobody is forced to sing solo. Shy children sing in the group takes, and the sound engineer mixes everyone together so the finished track sounds great whoever was loudest.</p>
-
-<div class="article-callout">
-  <h3>Working out the budget?</h3>
-  <p>Our guide to <a href="/blog/how-much-does-kids-party-cost-liverpool.html">what a kids' party costs in Liverpool</a> shows how to compare per-child and package pricing properly.</p>
 </div>
 """,
     },
@@ -628,7 +556,7 @@ def read_minutes(post):
 
 def nice_date(iso):
     d = date.fromisoformat(iso)
-    return d.strftime("%-d %B %Y")
+    return f"{d.day} {d.strftime('%B %Y')}"
 
 
 def post_url(post):
